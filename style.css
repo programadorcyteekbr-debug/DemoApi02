@@ -1,0 +1,71 @@
+/* Geral */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    user-select: none;
+    overflow: hidden;
+    background: transparent;
+}
+
+/* Menu */
+#modMenu {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    background: rgba(20, 20, 20, 0.92);
+    padding: 12px;
+    border-radius: 8px;
+    width: 240px;
+    color: #ffffff;
+    z-index: 9999;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+}
+
+/* Indica que pode arrastar pelo título */
+#modMenu h2 {
+    text-align: center;
+    margin: 0 0 10px 0;
+    font-size: 15px;
+    cursor: grab;
+    user-select: none;
+}
+
+/* Opções */
+.option {
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+/* Estados */
+.toggle.on {
+    background: linear-gradient(90deg,#1e7f43,#28a85a);
+}
+
+.toggle.off {
+    background: #333333;
+}
+
+/* Slider */
+input[type="range"] {
+    width: 100%;
+    margin-top: 6px;
+    cursor: pointer;
+}
+
+/* Canvas */
+#espCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 9998;
+}

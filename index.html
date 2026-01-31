@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>JessStrategy - Painel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="modMenu" role="dialog" aria-label="JessStrategy Painel">
+        <h2 id="menuTitle">JessStrategy - Painel</h2>
+
+        <div class="option toggle off" id="aimToggle">
+            Aim Assist: <span id="aimStatus">OFF</span>
+        </div>
+
+        <div class="option toggle off" id="ainkillToggle">
+            Ainkill (Headshot): <span id="ainkillStatus">OFF</span>
+        </div>
+
+        <div class="option toggle off" id="teleportToggle">
+            Teleport: <span id="teleportStatus">OFF</span>
+        </div>
+
+        <div class="option toggle off" id="medRunToggle">
+            Kits Médicos Correndo: <span id="medRunStatus">OFF</span>
+        </div>
+
+        <div class="option toggle off" id="espToggle">
+            ESP Linhas: <span id="espStatus">OFF</span>
+        </div>
+
+        <div class="option toggle off" id="boxEspToggle">
+            Box ESP: <span id="boxEspStatus">OFF</span>
+        </div>
+
+        <div class="option">
+            <label style="display:flex; justify-content:space-between; align-items:center;">
+                <span>Velocidade:</span>
+                <span id="speedValue">50</span>
+            </label>
+            <input type="range" id="speedSlider" min="1" max="100" value="50" aria-label="Velocidade">
+        </div>
+    </div>
+
+    <canvas id="espCanvas" aria-hidden="true"></canvas>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
